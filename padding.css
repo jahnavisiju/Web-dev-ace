@@ -1,0 +1,14 @@
+/* Same padding on all sides */
+padding: 20px;
+
+/* Top, right, bottom, left */
+padding: 10px 20px 15px 30px;
+
+/* Top & bottom | Left & right */
+padding: 10px 20px;
+
+/* Individual sides */
+padding-top: 10px;
+padding-right: 20px;
+padding-bottom: 15px;
+padding-left: 30px;
