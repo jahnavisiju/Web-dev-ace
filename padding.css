@@ -12,3 +12,9 @@ padding-top: 10px;
 padding-right: 20px;
 padding-bottom: 15px;
 padding-left: 30px;
+
+.box {
+    background-color: lightblue;
+    border: 3px solid blue;
+    padding: 30px;
+}
